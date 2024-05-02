@@ -1,12 +1,9 @@
-===============
-Troubleshooting
-===============
---------
+========
 Graphics
---------
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+========
+--------------------------
 Issues when saving figures
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+--------------------------
 If you experience issues when saving figures, you may want to switch to "Software OpenGL", especially if you have integrated Intel GPU.
 
 See this `OCTAVE documentation <https://docs.octave.org/latest/Hardware-vs-Software-Rendering.html>`_ for further explanation.
